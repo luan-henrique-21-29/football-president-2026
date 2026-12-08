@@ -1,17 +1,17 @@
 {
-  "gameSnapshot": "2026-12-07",
-  "syncedAt": "2026-12-07T19:37:14Z",
+  "gameSnapshot": "2026-12-08",
+  "syncedAt": "2026-12-08T18:30:27Z",
   "source": "dcaribou/transfermarkt-datasets (weekly Transfermarkt dataset)",
-  "playerCount": 19677,
+  "playerCount": 19746,
   "clubCount": 796,
   "transferCount": 6779,
-  "lineupUsagePairs": 13178,
+  "lineupUsagePairs": 12925,
   "lineupUsageWindowDays": 240,
   "ratingModel": "GCP calibrated market-age-position v2",
   "overallNote": "OVR e potencial são índices internos do Golaço Clash. Valores de mercado, contratos, transferências e frequência de titularidade vêm do datapack de futebol; titularidade recente é usada como contexto, enquanto posição natural e OVR continuam decidindo a escalação.",
-  "liveSquadsSyncedAt": "2026-12-07T19:41:03Z",
-  "liveSquadClubsSuccess": 125,
-  "liveSquadClubsFailed": 21,
-  "liveSquadApiSuccess": 125,
-  "liveSquadDirectSuccess": 0
+  "liveSquadsSyncedAt": "2026-12-08T18:34:10Z",
+  "liveSquadClubsSuccess": 138,
+  "liveSquadClubsFailed": 8,
+  "liveSquadApiSuccess": 111,
+  "liveSquadDirectSuccess": 27
 }
