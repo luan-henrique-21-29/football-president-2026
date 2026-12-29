@@ -1,12 +1,12 @@
 {
   "base": "EUR",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "source": "European Central Bank reference rates",
   "rates": {
     "EUR": 1.0,
-    "USD": 1.0677,
-    "GBP": 0.83538,
-    "BRL": 6.0621
+    "USD": 1.0662,
+    "GBP": 0.83415,
+    "BRL": 6.0564
   },
   "note": "Display conversion only. Club Dynasty 26 stores its internal economy in EUR to keep saves stable."
 }
